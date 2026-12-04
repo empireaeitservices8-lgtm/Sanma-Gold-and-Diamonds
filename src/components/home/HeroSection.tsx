@@ -74,7 +74,7 @@ export function HeroSection() {
     setActiveIndex((i) => (i === slides.length - 1 ? 0 : i + 1));
 
   return (
-    <section className="relative flex h-[74svh] min-h-[460px] max-h-[560px] items-center overflow-hidden bg-[#2D080D] font-[family-name:var(--font-jakarta)] md:h-[calc(100vh-80px)] md:min-h-[580px] md:max-h-[760px]">
+    <section className="relative flex h-[calc(100svh-64px)] min-h-[520px] items-center overflow-hidden bg-[#2D080D] font-[family-name:var(--font-jakarta)] md:h-[calc(100vh-80px)] md:min-h-[580px] md:max-h-[760px]">
       {/* Full-Bleed Sliding Background Track */}
       <div className="absolute inset-0 overflow-hidden">
         <div
