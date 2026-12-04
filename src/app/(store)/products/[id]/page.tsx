@@ -127,8 +127,8 @@ export default async function ProductDetailsPage({
             <span className="h-px w-10 bg-[#C9A24B]" />
           </div>
 
-          <h1 className="mt-2 font-[family-name:var(--font-playfair)] text-3xl font-normal leading-tight text-[#1A1412] sm:text-4xl lg:text-[42px]">
-            {product.name}
+          <h1 className="mt-2 text-3xl leading-tight tracking-tight text-[#1A1412] sm:text-4xl lg:text-[42px]">
+            <span className="font-bold">{product.name}</span>
           </h1>
 
           <div className="mt-3 flex flex-wrap items-baseline gap-4">

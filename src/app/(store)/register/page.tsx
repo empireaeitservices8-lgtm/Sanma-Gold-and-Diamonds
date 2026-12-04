@@ -75,8 +75,9 @@ export default function RegisterPage() {
             <span className="h-px w-10 bg-[#C9A24B]" />
           </div>
 
-          <h1 className="font-[family-name:var(--font-playfair)] text-3xl font-normal text-[#1A1412] sm:text-4xl">
-            Create Your <span className="text-[#5A0F18]">Account</span>
+          <h1 className="text-3xl tracking-tight text-[#1A1412] sm:text-4xl">
+            <span className="font-bold">Create Your</span>{" "}
+            <span className="font-light text-[#5A0F18]">Account</span>
           </h1>
 
           <p className="mt-2 text-sm text-[#5C4F48]">

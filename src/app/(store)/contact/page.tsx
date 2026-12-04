@@ -62,9 +62,9 @@ export default function ContactPage() {
             </p>
             <span className="h-px w-10 bg-[#C9A24B]" />
           </div>
-          <h2 className="font-[family-name:var(--font-playfair)] text-3xl font-normal text-[#1A1412] sm:text-4xl">
-            We&apos;d Love To{" "}
-            <span className="text-[#5A0F18]">Hear From You</span>
+          <h2 className="text-3xl tracking-tight text-[#1A1412] sm:text-4xl">
+            <span className="font-bold">We&apos;d Love To</span>{" "}
+            <span className="font-light text-[#5A0F18]">Hear From You</span>
           </h2>
           <p className="mt-4 text-sm leading-7 text-[#5C4F48]">
             Whether you are exploring a collection, looking for a special gift,
@@ -112,8 +112,9 @@ export default function ContactPage() {
 
         {/* Right: Enquiry Form */}
         <div className="rounded-2xl border border-[#D6C5B3]/70 bg-[#F4E9D7]/65 p-6 sm:p-10">
-          <h2 className="font-[family-name:var(--font-playfair)] text-2xl text-[#1A1412] sm:text-3xl">
-            Send Us An <span className="text-[#5A0F18]">Enquiry</span>
+          <h2 className="text-2xl tracking-tight text-[#1A1412] sm:text-3xl">
+            <span className="font-bold">Send Us An</span>{" "}
+            <span className="font-light text-[#5A0F18]">Enquiry</span>
           </h2>
           <p className="mt-2 text-sm text-[#5C4F48]">
             Fill out the form below and we will get back to you shortly.

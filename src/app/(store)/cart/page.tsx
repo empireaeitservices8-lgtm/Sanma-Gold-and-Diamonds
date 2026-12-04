@@ -103,8 +103,9 @@ export default function CartPage() {
             {/* Cart items */}
             <div>
               <div className="mb-6 flex items-center justify-between border-b border-[#C9A24B]/35 pb-4">
-                <h2 className="font-[family-name:var(--font-playfair)] text-2xl text-[#1A1412]">
-                  Your <span className="text-[#5A0F18]">Items</span>
+                <h2 className="text-2xl tracking-tight text-[#1A1412]">
+                  <span className="font-bold">Your</span>{" "}
+                  <span className="font-light text-[#5A0F18]">Items</span>
                 </h2>
 
                 <span className="rounded-full bg-[#F4E9D7] px-3.5 py-1 text-xs font-medium text-[#5A0F18]">
@@ -192,8 +193,9 @@ export default function CartPage() {
 
             {/* Order summary */}
             <aside className="h-fit rounded-2xl border border-[#D6C5B3]/75 bg-[#F4E9D7]/70 p-6 sm:p-8 lg:sticky lg:top-24">
-              <h2 className="font-[family-name:var(--font-playfair)] text-2xl text-[#1A1412]">
-                Order <span className="text-[#5A0F18]">Summary</span>
+              <h2 className="text-2xl tracking-tight text-[#1A1412]">
+                <span className="font-bold">Order</span>{" "}
+                <span className="font-light text-[#5A0F18]">Summary</span>
               </h2>
 
               <div className="mt-6 space-y-4 border-b border-[#C9A24B]/35 pb-6 text-sm">

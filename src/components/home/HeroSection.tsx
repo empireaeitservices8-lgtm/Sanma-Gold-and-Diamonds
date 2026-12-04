@@ -3,7 +3,13 @@
 import Image from "next/image";
 import Link from "next/link";
 import { useEffect, useState } from "react";
-import { Gem, ShieldCheck, Gift, ArrowLeft, ArrowRight } from "lucide-react";
+import {
+  ArrowRight,
+  ChevronLeft,
+  ChevronRight,
+  Pause,
+  Play,
+} from "lucide-react";
 
 const slides = [
   {
@@ -39,19 +45,13 @@ const slides = [
   {
     src: "https://images.unsplash.com/photo-1573408301185-9146fe634ad0?auto=format&fit=crop&w=1600&q=80",
     alt: "Sanma luxury jewellery showcase",
-    eyebrow: "Everyday Grace",
+    eyebrow: "Fine Craftsmanship",
     titleBoldPrimary: "Pure",
     titleBoldAccent: "brilliance,",
     titleLight: "quietly elegant.",
     subtitle:
       "Refined proportions and transparent pricing for confident gifting.",
   },
-];
-
-const trustBadges = [
-  { icon: Gem, label: "Certified", sublabel: "Diamonds" },
-  { icon: ShieldCheck, label: "Trusted", sublabel: "Quality" },
-  { icon: Gift, label: "Elegant", sublabel: "Packaging" },
 ];
 
 export function HeroSection() {
@@ -62,7 +62,7 @@ export function HeroSection() {
     if (isPaused) return;
     const timer = setInterval(() => {
       setActiveIndex((i) => (i === slides.length - 1 ? 0 : i + 1));
-    }, 4000);
+    }, 4500);
     return () => clearInterval(timer);
   }, [isPaused]);
 
@@ -74,69 +74,9 @@ export function HeroSection() {
     setActiveIndex((i) => (i === slides.length - 1 ? 0 : i + 1));
 
   return (
-    <section className="relative flex min-h-[calc(100svh-64px)] flex-col justify-between overflow-hidden bg-[#FBF2E3] font-[family-name:var(--font-jakarta)] md:block md:min-h-[580px] lg:h-[calc(100vh-80px)] lg:min-h-[560px] lg:max-h-[720px]">
-      {/* Mobile Framed Slider Card (< md) */}
-      <div className="px-4 pt-3 md:hidden">
-        <div className="relative h-[32svh] min-h-[200px] max-h-[260px] w-full overflow-hidden rounded-2xl border border-[#D6C5B3]/70 bg-[#F4E9D7] shadow-sm">
-          <div
-            className="flex h-full w-full transition-transform duration-700 ease-out"
-            style={{ transform: `translateX(-${activeIndex * 100}%)` }}
-          >
-            {slides.map((slide, idx) => (
-              <div key={slide.src} className="relative h-full w-full shrink-0">
-                <Image
-                  src={slide.src}
-                  alt={slide.alt}
-                  fill
-                  sizes="100vw"
-                  quality={95}
-                  priority={idx === 0}
-                  className="object-cover object-right"
-                />
-              </div>
-            ))}
-          </div>
-
-          {/* Mobile Slide Dots & Arrows */}
-          <div className="absolute bottom-2.5 left-3 right-3 z-10 flex items-center justify-between">
-            <div className="flex items-center gap-1.5 rounded-full bg-black/30 px-2.5 py-1 backdrop-blur-sm">
-              {slides.map((slide, idx) => (
-                <button
-                  key={slide.src}
-                  type="button"
-                  onClick={() => setActiveIndex(idx)}
-                  aria-label={`Show slide ${idx + 1}`}
-                  className={`h-1.5 rounded-full transition-all duration-300 ${
-                    idx === activeIndex ? "w-5 bg-white" : "w-1.5 bg-white/60"
-                  }`}
-                />
-              ))}
-            </div>
-
-            <div className="flex items-center gap-1.5">
-              <button
-                type="button"
-                onClick={prevSlide}
-                aria-label="Previous slide"
-                className="flex h-7 w-7 items-center justify-center rounded-full bg-[#FBF2E3]/90 text-[#2A1F1D] shadow-sm backdrop-blur-sm"
-              >
-                <ArrowLeft size={13} strokeWidth={1.8} />
-              </button>
-              <button
-                type="button"
-                onClick={nextSlide}
-                aria-label="Next slide"
-                className="flex h-7 w-7 items-center justify-center rounded-full bg-[#FBF2E3]/90 text-[#2A1F1D] shadow-sm backdrop-blur-sm"
-              >
-                <ArrowRight size={13} strokeWidth={1.8} />
-              </button>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      {/* Desktop Full-Bleed Sliding Background Track (md+) */}
-      <div className="absolute inset-0 hidden overflow-hidden md:block">
+    <section className="relative flex h-[74svh] min-h-[460px] max-h-[560px] items-center overflow-hidden bg-[#2D080D] font-[family-name:var(--font-jakarta)] md:h-[calc(100vh-80px)] md:min-h-[580px] md:max-h-[760px]">
+      {/* Full-Bleed Sliding Background Track */}
+      <div className="absolute inset-0 overflow-hidden">
         <div
           className="flex h-full w-full transition-transform duration-700 ease-out"
           style={{ transform: `translateX(-${activeIndex * 100}%)` }}
@@ -150,139 +90,98 @@ export function HeroSection() {
                 sizes="100vw"
                 quality={95}
                 priority={idx === 0}
-                className="object-cover object-right"
+                className="object-cover object-[66%_22%] sm:object-right"
               />
             </div>
           ))}
         </div>
-        <div className="pointer-events-none absolute inset-0 bg-gradient-to-r from-[#FBF2E3] from-25% via-[#FBF2E3]/78 via-45% to-transparent to-65%" />
+        {/* Deep Burgundy Editorial Overlay */}
+        <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#240509]/92 via-[#380A11]/68 to-[#240509]/45 md:bg-gradient-to-r md:from-[#240509]/92 md:via-[#380A11]/72 md:to-[#240509]/25" />
       </div>
 
       {/* Main Content */}
-      <div className="relative mx-auto flex flex-1 w-full max-w-7xl items-center px-4 pb-5 pt-4 sm:px-6 md:h-full md:min-h-[580px] md:py-14 lg:min-h-0 lg:px-8">
-        <div className="w-full max-w-xl">
-          <div className="mb-2 flex items-center gap-3 sm:mb-4 sm:gap-4">
-            <span className="h-px w-8 bg-[#B0842D] sm:w-12" />
-            <p className="text-[10px] font-semibold uppercase tracking-[0.22em] text-[#5A0F18] sm:text-xs sm:tracking-[0.25em]">
+      <div className="relative z-10 mx-auto flex w-full max-w-7xl items-center px-5 pb-14 pt-6 sm:px-6 md:pb-20 md:pt-10 lg:px-8">
+        <div className="max-w-xl">
+          <div className="mb-4 flex items-center gap-3 sm:mb-5 sm:gap-4">
+            <span className="h-px w-8 bg-[#E2BE68] sm:w-10" />
+            <p className="text-[11px] font-semibold uppercase tracking-[0.25em] text-[#E2BE68] sm:text-xs">
               {current.eyebrow}
             </p>
           </div>
 
           <h1
             key={activeIndex}
-            className="text-[32px] leading-[1.08] tracking-tight transition-opacity duration-500 sm:text-5xl lg:text-[64px]"
+            className="text-[38px] leading-[1.1] tracking-tight transition-opacity duration-500 sm:text-6xl lg:text-[66px]"
           >
-            <span className="font-bold text-[#1A1412]">
+            <span className="font-bold text-white">
               {current.titleBoldPrimary}{" "}
             </span>
-            <span className="font-bold text-[#B0842D]">
+            <span className="font-bold text-[#E2BE68]">
               {current.titleBoldAccent}
             </span>
-            <span className="mt-0.5 block font-light text-[#4E423C] sm:mt-1">
+            <span className="mt-1 block font-light text-white/90">
               {current.titleLight}
             </span>
           </h1>
 
-          <p className="mt-2.5 max-w-md text-[13px] leading-5 text-[#3A302C] sm:mt-5 sm:text-base sm:leading-7">
+          <p className="mt-4 max-w-md text-sm leading-relaxed text-white/80 sm:mt-6 sm:text-base sm:leading-7">
             {current.subtitle}
           </p>
 
-          <div className="mt-4 grid grid-cols-2 gap-2.5 sm:mt-8 sm:flex sm:flex-wrap sm:items-center sm:gap-4">
+          {/* Signature Pill CTAs */}
+          <div className="mt-8 flex flex-wrap items-center gap-3.5 sm:mt-9 sm:gap-4">
             <Link
               href="/products"
-              className="group inline-flex items-center justify-center gap-1.5 rounded-full bg-[#5A0F18] px-4 py-3 text-center text-xs font-medium text-white shadow-sm transition hover:bg-[#430A11] sm:gap-2 sm:px-8 sm:py-3.5 sm:text-sm"
+              className="group inline-flex items-center gap-3 rounded-full bg-gradient-to-r from-[#E6C574] to-[#CFA449] py-2 pl-6 pr-2 text-xs font-semibold uppercase tracking-[0.16em] text-[#2A080D] shadow-md transition hover:brightness-105 sm:py-2.5 sm:pl-7 sm:pr-2.5"
             >
               <span>Explore Collection</span>
-              <span className="transition-transform duration-200 group-hover:translate-x-0.5">
-                &rarr;
+              <span className="flex h-8 w-8 items-center justify-center rounded-full bg-[#3A0A11] text-white transition-transform duration-200 group-hover:translate-x-0.5 sm:h-9 sm:w-9">
+                <ArrowRight size={15} strokeWidth={2} />
               </span>
             </Link>
 
             <Link
               href="/about"
-              className="inline-flex items-center justify-center rounded-full border border-[#8C7A6B]/55 bg-[#FBF2E3]/80 px-4 py-3 text-center text-xs font-medium text-[#2A1F1D] backdrop-blur-sm transition hover:border-[#5A0F18] hover:text-[#5A0F18] sm:px-8 sm:py-3.5 sm:text-sm"
+              className="inline-flex items-center justify-center rounded-full border border-white/35 bg-white/5 px-7 py-3.5 text-xs font-semibold uppercase tracking-[0.16em] text-white backdrop-blur-sm transition hover:border-[#E2BE68] hover:bg-white/10 sm:py-4 sm:px-8"
             >
               Our Story
             </Link>
           </div>
-
-          {/* Trust Badges */}
-          <div className="mt-4 grid max-w-md grid-cols-3 divide-x divide-[#D6C5B3] rounded-2xl border border-[#D6C5B3]/60 bg-[#F4E9D7]/55 py-2.5 sm:mt-10 sm:rounded-none sm:border-0 sm:bg-transparent sm:py-0">
-            {trustBadges.map((badge, idx) => {
-              const Icon = badge.icon;
-              return (
-                <div
-                  key={badge.label}
-                  className={`flex flex-col items-center text-center ${
-                    idx === 0
-                      ? "px-1 sm:pl-0 sm:pr-4"
-                      : idx === 1
-                      ? "px-1 sm:px-4"
-                      : "px-1 sm:pl-4 sm:pr-0"
-                  }`}
-                >
-                  <Icon
-                    size={17}
-                    strokeWidth={1.5}
-                    className="mb-1 text-[#5A0F18] sm:mb-2 sm:h-5 sm:w-5"
-                  />
-                  <span className="text-[10px] font-semibold leading-tight text-[#2A1F1D] sm:text-xs">
-                    {badge.label}
-                  </span>
-                  <span className="text-[10px] leading-tight text-[#4E423C] sm:text-xs">
-                    {badge.sublabel}
-                  </span>
-                </div>
-              );
-            })}
-          </div>
         </div>
       </div>
 
-      {/* Desktop Bottom-Right Carousel Controls (md+) */}
-      <div
-        onMouseEnter={() => setIsPaused(true)}
-        onMouseLeave={() => setIsPaused(false)}
-        className="absolute bottom-6 right-6 z-10 hidden items-center gap-4 md:flex lg:bottom-8 lg:right-10"
-      >
-        <span className="rounded-full bg-black/20 px-3 py-1 text-[11px] font-medium tracking-widest text-white backdrop-blur-sm">
-          0{activeIndex + 1} / 0{slides.length}
-        </span>
+      {/* Bottom-Right Controls: Pause/Play + Prev + Next */}
+      <div className="absolute bottom-5 right-5 z-10 flex items-center gap-2.5 sm:bottom-8 sm:right-8">
+        <button
+          type="button"
+          onClick={() => setIsPaused((prev) => !prev)}
+          aria-label={isPaused ? "Play slideshow" : "Pause slideshow"}
+          className="flex h-10 w-10 items-center justify-center rounded-full border border-white/25 bg-black/25 text-white backdrop-blur-sm transition hover:border-[#E2BE68] hover:bg-black/45"
+        >
+          {isPaused ? (
+            <Play size={15} strokeWidth={1.75} />
+          ) : (
+            <Pause size={15} strokeWidth={1.75} />
+          )}
+        </button>
 
-        <div className="flex items-center gap-2 rounded-full bg-black/20 px-3 py-1.5 backdrop-blur-sm">
-          {slides.map((slide, idx) => (
-            <button
-              key={slide.src}
-              type="button"
-              onClick={() => setActiveIndex(idx)}
-              aria-label={`Show slide ${idx + 1}`}
-              className={`h-2 rounded-full transition-all duration-300 ${
-                idx === activeIndex
-                  ? "w-6 bg-white"
-                  : "w-2 bg-white/55 hover:bg-white/85"
-              }`}
-            />
-          ))}
-        </div>
+        <button
+          type="button"
+          onClick={prevSlide}
+          aria-label="Previous slide"
+          className="flex h-10 w-10 items-center justify-center rounded-full border border-white/25 bg-black/25 text-white backdrop-blur-sm transition hover:border-[#E2BE68] hover:bg-black/45"
+        >
+          <ChevronLeft size={16} strokeWidth={1.75} />
+        </button>
 
-        <div className="flex items-center gap-2">
-          <button
-            type="button"
-            onClick={prevSlide}
-            aria-label="Previous slide"
-            className="flex h-9 w-9 items-center justify-center rounded-full border border-[#8C7A6B]/50 bg-[#FBF2E3]/85 text-[#2A1F1D] backdrop-blur-sm transition hover:border-[#5A0F18] hover:bg-[#5A0F18] hover:text-white"
-          >
-            <ArrowLeft size={15} strokeWidth={1.75} />
-          </button>
-          <button
-            type="button"
-            onClick={nextSlide}
-            aria-label="Next slide"
-            className="flex h-9 w-9 items-center justify-center rounded-full border border-[#8C7A6B]/50 bg-[#FBF2E3]/85 text-[#2A1F1D] backdrop-blur-sm transition hover:border-[#5A0F18] hover:bg-[#5A0F18] hover:text-white"
-          >
-            <ArrowRight size={15} strokeWidth={1.75} />
-          </button>
-        </div>
+        <button
+          type="button"
+          onClick={nextSlide}
+          aria-label="Next slide"
+          className="flex h-10 w-10 items-center justify-center rounded-full border border-white/25 bg-black/25 text-white backdrop-blur-sm transition hover:border-[#E2BE68] hover:bg-black/45"
+        >
+          <ChevronRight size={16} strokeWidth={1.75} />
+        </button>
       </div>
     </section>
   );

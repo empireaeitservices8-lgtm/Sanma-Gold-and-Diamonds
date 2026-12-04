@@ -252,8 +252,9 @@ export function PriceTransparency() {
           </p>
           <span className="h-px w-8 bg-[#C9A24B]" />
         </div>
-        <h2 className="mt-4 font-[family-name:var(--font-bodoni)] text-3xl font-normal text-[#FBF2E3] sm:text-4xl">
-          Beautiful Jewellery. Clear Pricing.
+        <h2 className="mt-4 text-3xl tracking-tight text-[#FBF2E3] sm:text-4xl">
+          <span className="font-bold">Beautiful Jewellery.</span>{" "}
+          <span className="font-light text-[#E2BE68]">Clear Pricing.</span>
         </h2>
         <p className="mt-5 text-sm leading-7 text-[#FBF2E3]/80 sm:text-base">
           We believe buying jewellery should feel as special as wearing it.

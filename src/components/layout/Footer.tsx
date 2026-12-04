@@ -69,7 +69,7 @@ export default function Footer() {
 
         {/* Quick Links */}
         <div>
-          <h3 className="font-[family-name:var(--font-playfair)] text-xl text-[#5A0F18]">
+          <h3 className="text-lg font-bold tracking-tight text-[#5A0F18]">
             Quick Links
           </h3>
           <div className="mt-5 flex flex-col gap-3.5 text-sm text-[#5C4F48]">
@@ -102,7 +102,7 @@ export default function Footer() {
 
         {/* Customer Support */}
         <div>
-          <h3 className="font-[family-name:var(--font-playfair)] text-xl text-[#5A0F18]">
+          <h3 className="text-lg font-bold tracking-tight text-[#5A0F18]">
             Customer Care
           </h3>
           <div className="mt-5 flex flex-col gap-3.5 text-sm text-[#5C4F48]">
@@ -123,7 +123,7 @@ export default function Footer() {
 
         {/* Get In Touch */}
         <div>
-          <h3 className="font-[family-name:var(--font-playfair)] text-xl text-[#5A0F18]">
+          <h3 className="text-lg font-bold tracking-tight text-[#5A0F18]">
             Get In Touch
           </h3>
           <div className="mt-5 flex flex-col gap-4 text-sm text-[#5C4F48]">
