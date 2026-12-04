@@ -18,7 +18,7 @@ export default function PageHero({
   imageAlt,
 }: PageHeroProps) {
   return (
-    <section className="relative flex min-h-[200px] items-center justify-center overflow-hidden border-b border-[#D6C5B3]/60 bg-[#F4E9D7] px-5 py-10 text-center sm:min-h-[240px] sm:py-12 lg:min-h-[270px]">
+    <section className="relative flex min-h-[170px] items-center justify-center overflow-hidden border-b border-[#D6C5B3]/60 bg-[#F4E9D7] px-5 py-8 text-center sm:min-h-[240px] sm:py-12 lg:min-h-[270px]">
       <Image
         src={imageSrc}
         alt={imageAlt}

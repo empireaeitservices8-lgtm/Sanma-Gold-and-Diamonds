@@ -74,7 +74,7 @@ export function HeroSection() {
     setActiveIndex((i) => (i === slides.length - 1 ? 0 : i + 1));
 
   return (
-    <section className="relative min-h-[540px] overflow-hidden bg-[#FBF2E3] font-[family-name:var(--font-jakarta)] sm:min-h-[580px] lg:h-[calc(100vh-80px)] lg:min-h-[560px] lg:max-h-[720px]">
+    <section className="relative flex min-h-[calc(100svh-64px)] items-center overflow-hidden bg-[#FBF2E3] font-[family-name:var(--font-jakarta)] sm:block sm:min-h-[580px] lg:h-[calc(100vh-80px)] lg:min-h-[560px] lg:max-h-[720px]">
       {/* Sliding Background Track */}
       <div className="absolute inset-0 overflow-hidden">
         <div
@@ -99,18 +99,18 @@ export function HeroSection() {
       </div>
 
       {/* Main Content */}
-      <div className="relative mx-auto flex h-full min-h-[540px] max-w-7xl items-center px-5 pb-20 pt-10 sm:min-h-[580px] sm:px-6 sm:py-14 lg:min-h-0 lg:px-8">
+      <div className="relative mx-auto flex h-full w-full max-w-7xl items-center px-4 pb-16 pt-6 sm:min-h-[580px] sm:px-6 sm:py-14 lg:min-h-0 lg:px-8">
         <div className="w-full max-w-xl">
-          <div className="mb-4 flex items-center gap-3 sm:mb-5 sm:gap-4">
-            <span className="h-px w-10 bg-[#B0842D] sm:w-12" />
-            <p className="text-[11px] font-semibold uppercase tracking-[0.25em] text-[#5A0F18] sm:text-xs">
+          <div className="mb-2.5 flex items-center gap-3 sm:mb-5 sm:gap-4">
+            <span className="h-px w-8 bg-[#B0842D] sm:w-12" />
+            <p className="text-[10px] font-semibold uppercase tracking-[0.22em] text-[#5A0F18] sm:text-xs sm:tracking-[0.25em]">
               {current.eyebrow}
             </p>
           </div>
 
           <h1
             key={activeIndex}
-            className="text-[40px] leading-[1.08] tracking-tight transition-opacity duration-500 sm:text-6xl lg:text-[64px]"
+            className="text-[34px] leading-[1.08] tracking-tight transition-opacity duration-500 sm:text-6xl lg:text-[64px]"
           >
             <span className="font-bold text-[#1A1412]">
               {current.titleBoldPrimary}{" "}
@@ -118,19 +118,19 @@ export function HeroSection() {
             <span className="font-bold text-[#B0842D]">
               {current.titleBoldAccent}
             </span>
-            <span className="mt-1 block font-light text-[#4E423C]">
+            <span className="mt-0.5 block font-light text-[#4E423C] sm:mt-1">
               {current.titleLight}
             </span>
           </h1>
 
-          <p className="mt-4 max-w-md text-sm leading-6 text-[#3A302C] sm:mt-5 sm:text-base sm:leading-7">
+          <p className="mt-3 max-w-md text-[13px] leading-5 text-[#3A302C] sm:mt-5 sm:text-base sm:leading-7">
             {current.subtitle}
           </p>
 
-          <div className="mt-7 flex flex-col gap-3 sm:mt-8 sm:flex-row sm:flex-wrap sm:items-center sm:gap-4">
+          <div className="mt-5 grid grid-cols-2 gap-2.5 sm:mt-8 sm:flex sm:flex-wrap sm:items-center sm:gap-4">
             <Link
               href="/products"
-              className="group inline-flex items-center justify-center gap-2 rounded-full bg-[#5A0F18] px-7 py-3.5 text-center text-sm font-medium text-white shadow-sm transition hover:bg-[#430A11] sm:px-8"
+              className="group inline-flex items-center justify-center gap-1.5 rounded-full bg-[#5A0F18] px-4 py-3 text-center text-xs font-medium text-white shadow-sm transition hover:bg-[#430A11] sm:gap-2 sm:px-8 sm:py-3.5 sm:text-sm"
             >
               <span>Explore Collection</span>
               <span className="transition-transform duration-200 group-hover:translate-x-0.5">
@@ -140,14 +140,14 @@ export function HeroSection() {
 
             <Link
               href="/about"
-              className="rounded-full border border-[#8C7A6B]/55 bg-[#FBF2E3]/80 px-7 py-3.5 text-center text-sm font-medium text-[#2A1F1D] backdrop-blur-sm transition hover:border-[#5A0F18] hover:text-[#5A0F18] sm:px-8"
+              className="inline-flex items-center justify-center rounded-full border border-[#8C7A6B]/55 bg-[#FBF2E3]/80 px-4 py-3 text-center text-xs font-medium text-[#2A1F1D] backdrop-blur-sm transition hover:border-[#5A0F18] hover:text-[#5A0F18] sm:px-8 sm:py-3.5 sm:text-sm"
             >
               Our Story
             </Link>
           </div>
 
           {/* Trust Badges */}
-          <div className="mt-8 grid max-w-md grid-cols-3 divide-x divide-[#D6C5B3] sm:mt-10">
+          <div className="mt-6 grid max-w-md grid-cols-3 divide-x divide-[#D6C5B3] sm:mt-10">
             {trustBadges.map((badge, idx) => {
               const Icon = badge.icon;
               return (
@@ -162,14 +162,14 @@ export function HeroSection() {
                   }`}
                 >
                   <Icon
-                    size={20}
+                    size={18}
                     strokeWidth={1.5}
-                    className="mb-1.5 text-[#5A0F18] sm:mb-2"
+                    className="mb-1 text-[#5A0F18] sm:mb-2 sm:h-5 sm:w-5"
                   />
-                  <span className="text-[11px] font-semibold leading-tight text-[#2A1F1D] sm:text-xs">
+                  <span className="text-[10px] font-semibold leading-tight text-[#2A1F1D] sm:text-xs">
                     {badge.label}
                   </span>
-                  <span className="text-[11px] leading-tight text-[#4E423C] sm:text-xs">
+                  <span className="text-[10px] leading-tight text-[#4E423C] sm:text-xs">
                     {badge.sublabel}
                   </span>
                 </div>
@@ -183,7 +183,7 @@ export function HeroSection() {
       <div
         onMouseEnter={() => setIsPaused(true)}
         onMouseLeave={() => setIsPaused(false)}
-        className="absolute bottom-4 right-4 z-10 flex items-center gap-3 sm:bottom-6 sm:right-6 sm:gap-4 lg:bottom-8 lg:right-10"
+        className="absolute bottom-3 right-4 z-10 flex items-center gap-2.5 sm:bottom-6 sm:right-6 sm:gap-4 lg:bottom-8 lg:right-10"
       >
         <span className="hidden rounded-full bg-black/20 px-3 py-1 text-[11px] font-medium tracking-widest text-white backdrop-blur-sm sm:inline-block">
           0{activeIndex + 1} / 0{slides.length}
