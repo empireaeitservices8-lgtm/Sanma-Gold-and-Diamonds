@@ -74,9 +74,69 @@ export function HeroSection() {
     setActiveIndex((i) => (i === slides.length - 1 ? 0 : i + 1));
 
   return (
-    <section className="relative flex min-h-[calc(100svh-64px)] items-center overflow-hidden bg-[#FBF2E3] font-[family-name:var(--font-jakarta)] sm:block sm:min-h-[580px] lg:h-[calc(100vh-80px)] lg:min-h-[560px] lg:max-h-[720px]">
-      {/* Sliding Background Track */}
-      <div className="absolute inset-0 overflow-hidden">
+    <section className="relative flex min-h-[calc(100svh-64px)] flex-col justify-between overflow-hidden bg-[#FBF2E3] font-[family-name:var(--font-jakarta)] md:block md:min-h-[580px] lg:h-[calc(100vh-80px)] lg:min-h-[560px] lg:max-h-[720px]">
+      {/* Mobile Framed Slider Card (< md) */}
+      <div className="px-4 pt-3 md:hidden">
+        <div className="relative h-[32svh] min-h-[200px] max-h-[260px] w-full overflow-hidden rounded-2xl border border-[#D6C5B3]/70 bg-[#F4E9D7] shadow-sm">
+          <div
+            className="flex h-full w-full transition-transform duration-700 ease-out"
+            style={{ transform: `translateX(-${activeIndex * 100}%)` }}
+          >
+            {slides.map((slide, idx) => (
+              <div key={slide.src} className="relative h-full w-full shrink-0">
+                <Image
+                  src={slide.src}
+                  alt={slide.alt}
+                  fill
+                  sizes="100vw"
+                  quality={95}
+                  priority={idx === 0}
+                  className="object-cover object-right"
+                />
+              </div>
+            ))}
+          </div>
+
+          {/* Mobile Slide Dots & Arrows */}
+          <div className="absolute bottom-2.5 left-3 right-3 z-10 flex items-center justify-between">
+            <div className="flex items-center gap-1.5 rounded-full bg-black/30 px-2.5 py-1 backdrop-blur-sm">
+              {slides.map((slide, idx) => (
+                <button
+                  key={slide.src}
+                  type="button"
+                  onClick={() => setActiveIndex(idx)}
+                  aria-label={`Show slide ${idx + 1}`}
+                  className={`h-1.5 rounded-full transition-all duration-300 ${
+                    idx === activeIndex ? "w-5 bg-white" : "w-1.5 bg-white/60"
+                  }`}
+                />
+              ))}
+            </div>
+
+            <div className="flex items-center gap-1.5">
+              <button
+                type="button"
+                onClick={prevSlide}
+                aria-label="Previous slide"
+                className="flex h-7 w-7 items-center justify-center rounded-full bg-[#FBF2E3]/90 text-[#2A1F1D] shadow-sm backdrop-blur-sm"
+              >
+                <ArrowLeft size={13} strokeWidth={1.8} />
+              </button>
+              <button
+                type="button"
+                onClick={nextSlide}
+                aria-label="Next slide"
+                className="flex h-7 w-7 items-center justify-center rounded-full bg-[#FBF2E3]/90 text-[#2A1F1D] shadow-sm backdrop-blur-sm"
+              >
+                <ArrowRight size={13} strokeWidth={1.8} />
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      {/* Desktop Full-Bleed Sliding Background Track (md+) */}
+      <div className="absolute inset-0 hidden overflow-hidden md:block">
         <div
           className="flex h-full w-full transition-transform duration-700 ease-out"
           style={{ transform: `translateX(-${activeIndex * 100}%)` }}
@@ -90,18 +150,18 @@ export function HeroSection() {
                 sizes="100vw"
                 quality={95}
                 priority={idx === 0}
-                className="object-cover object-[78%_center] sm:object-right"
+                className="object-cover object-right"
               />
             </div>
           ))}
         </div>
-        <div className="pointer-events-none absolute inset-0 bg-gradient-to-b from-[#FBF2E3]/92 via-[#FBF2E3]/75 to-[#FBF2E3]/45 md:bg-gradient-to-r md:from-[#FBF2E3] md:from-25% md:via-[#FBF2E3]/78 md:via-45% md:to-transparent md:to-65%" />
+        <div className="pointer-events-none absolute inset-0 bg-gradient-to-r from-[#FBF2E3] from-25% via-[#FBF2E3]/78 via-45% to-transparent to-65%" />
       </div>
 
       {/* Main Content */}
-      <div className="relative mx-auto flex h-full w-full max-w-7xl items-center px-4 pb-16 pt-6 sm:min-h-[580px] sm:px-6 sm:py-14 lg:min-h-0 lg:px-8">
+      <div className="relative mx-auto flex flex-1 w-full max-w-7xl items-center px-4 pb-5 pt-4 sm:px-6 md:h-full md:min-h-[580px] md:py-14 lg:min-h-0 lg:px-8">
         <div className="w-full max-w-xl">
-          <div className="mb-2.5 flex items-center gap-3 sm:mb-5 sm:gap-4">
+          <div className="mb-2 flex items-center gap-3 sm:mb-4 sm:gap-4">
             <span className="h-px w-8 bg-[#B0842D] sm:w-12" />
             <p className="text-[10px] font-semibold uppercase tracking-[0.22em] text-[#5A0F18] sm:text-xs sm:tracking-[0.25em]">
               {current.eyebrow}
@@ -110,7 +170,7 @@ export function HeroSection() {
 
           <h1
             key={activeIndex}
-            className="text-[34px] leading-[1.08] tracking-tight transition-opacity duration-500 sm:text-6xl lg:text-[64px]"
+            className="text-[32px] leading-[1.08] tracking-tight transition-opacity duration-500 sm:text-5xl lg:text-[64px]"
           >
             <span className="font-bold text-[#1A1412]">
               {current.titleBoldPrimary}{" "}
@@ -123,11 +183,11 @@ export function HeroSection() {
             </span>
           </h1>
 
-          <p className="mt-3 max-w-md text-[13px] leading-5 text-[#3A302C] sm:mt-5 sm:text-base sm:leading-7">
+          <p className="mt-2.5 max-w-md text-[13px] leading-5 text-[#3A302C] sm:mt-5 sm:text-base sm:leading-7">
             {current.subtitle}
           </p>
 
-          <div className="mt-5 grid grid-cols-2 gap-2.5 sm:mt-8 sm:flex sm:flex-wrap sm:items-center sm:gap-4">
+          <div className="mt-4 grid grid-cols-2 gap-2.5 sm:mt-8 sm:flex sm:flex-wrap sm:items-center sm:gap-4">
             <Link
               href="/products"
               className="group inline-flex items-center justify-center gap-1.5 rounded-full bg-[#5A0F18] px-4 py-3 text-center text-xs font-medium text-white shadow-sm transition hover:bg-[#430A11] sm:gap-2 sm:px-8 sm:py-3.5 sm:text-sm"
@@ -147,7 +207,7 @@ export function HeroSection() {
           </div>
 
           {/* Trust Badges */}
-          <div className="mt-6 grid max-w-md grid-cols-3 divide-x divide-[#D6C5B3] sm:mt-10">
+          <div className="mt-4 grid max-w-md grid-cols-3 divide-x divide-[#D6C5B3] rounded-2xl border border-[#D6C5B3]/60 bg-[#F4E9D7]/55 py-2.5 sm:mt-10 sm:rounded-none sm:border-0 sm:bg-transparent sm:py-0">
             {trustBadges.map((badge, idx) => {
               const Icon = badge.icon;
               return (
@@ -155,14 +215,14 @@ export function HeroSection() {
                   key={badge.label}
                   className={`flex flex-col items-center text-center ${
                     idx === 0
-                      ? "pr-2 sm:pr-4"
+                      ? "px-1 sm:pl-0 sm:pr-4"
                       : idx === 1
-                      ? "px-2 sm:px-4"
-                      : "pl-2 sm:pl-4"
+                      ? "px-1 sm:px-4"
+                      : "px-1 sm:pl-4 sm:pr-0"
                   }`}
                 >
                   <Icon
-                    size={18}
+                    size={17}
                     strokeWidth={1.5}
                     className="mb-1 text-[#5A0F18] sm:mb-2 sm:h-5 sm:w-5"
                   />
@@ -179,13 +239,13 @@ export function HeroSection() {
         </div>
       </div>
 
-      {/* Bottom-Right Carousel Controls */}
+      {/* Desktop Bottom-Right Carousel Controls (md+) */}
       <div
         onMouseEnter={() => setIsPaused(true)}
         onMouseLeave={() => setIsPaused(false)}
-        className="absolute bottom-3 right-4 z-10 flex items-center gap-2.5 sm:bottom-6 sm:right-6 sm:gap-4 lg:bottom-8 lg:right-10"
+        className="absolute bottom-6 right-6 z-10 hidden items-center gap-4 md:flex lg:bottom-8 lg:right-10"
       >
-        <span className="hidden rounded-full bg-black/20 px-3 py-1 text-[11px] font-medium tracking-widest text-white backdrop-blur-sm sm:inline-block">
+        <span className="rounded-full bg-black/20 px-3 py-1 text-[11px] font-medium tracking-widest text-white backdrop-blur-sm">
           0{activeIndex + 1} / 0{slides.length}
         </span>
 
