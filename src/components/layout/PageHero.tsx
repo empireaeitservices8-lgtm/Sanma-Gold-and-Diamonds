@@ -18,7 +18,7 @@ export default function PageHero({
   imageAlt,
 }: PageHeroProps) {
   return (
-    <section className="relative flex min-h-[170px] items-center justify-center overflow-hidden border-b border-[#D6C5B3]/60 bg-[#F4E9D7] px-5 py-8 text-center sm:min-h-[240px] sm:py-12 lg:min-h-[270px]">
+    <section className="relative flex min-h-[170px] items-center justify-center overflow-hidden border-b border-[#D6C5B3]/60 bg-[#2D080D] px-5 py-8 text-center sm:min-h-[240px] sm:py-12 lg:min-h-[270px]">
       <Image
         src={imageSrc}
         alt={imageAlt}
@@ -28,25 +28,24 @@ export default function PageHero({
         priority
         className="object-cover object-center"
       />
-      <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_center,rgba(251,242,227,0.86)_0%,rgba(251,242,227,0.55)_55%,rgba(251,242,227,0.30)_100%)]" />
+      <div className="pointer-events-none absolute inset-0 bg-gradient-to-b from-[#240509]/78 via-[#380A11]/68 to-[#240509]/88" />
 
       <div className="relative z-10 mx-auto max-w-3xl">
         <div className="mb-4 flex items-center justify-center gap-3">
-          <span className="h-px w-8 bg-[#C9A24B]" />
-          <p className="text-[11px] font-semibold uppercase tracking-[0.26em] text-[#5A0F18] sm:text-xs">
+          <span className="h-px w-8 bg-[#E2BE68]" />
+          <p className="text-[11px] font-semibold uppercase tracking-[0.26em] text-[#E2BE68] sm:text-xs">
             {eyebrow}
           </p>
-          <span className="h-px w-8 bg-[#C9A24B]" />
+          <span className="h-px w-8 bg-[#E2BE68]" />
         </div>
-        <h1 className="text-4xl leading-[1.08] tracking-tight text-[#1A1412] sm:text-6xl lg:text-[60px]">
-          <span className="font-bold">{titleStart}</span>{" "}
-          <span className="font-light text-[#5A0F18]">{titleAccent}</span>
+        <h1 className="text-4xl leading-[1.08] tracking-tight sm:text-6xl lg:text-[60px]">
+          <span className="font-bold text-white">{titleStart}</span>{" "}
+          <span className="font-light text-[#E2BE68]">{titleAccent}</span>
         </h1>
-        <p className="mx-auto mt-5 max-w-xl text-sm leading-7 text-[#3A302C] sm:text-base sm:leading-8">
+        <p className="mx-auto mt-5 max-w-xl text-sm leading-7 text-white/80 sm:text-base sm:leading-8">
           {description}
         </p>
       </div>
     </section>
   );
 }
-

@@ -80,7 +80,7 @@ export default function CartPage() {
             <ShoppingBag
               size={48}
               strokeWidth={1}
-              className="mx-auto text-[#C9A24B]"
+              className="mx-auto text-[#5A0F18]"
             />
 
             <h2 className="mt-6 font-[family-name:var(--font-playfair)] text-3xl text-[#1A1412]">
@@ -150,7 +150,7 @@ export default function CartPage() {
                             type="button"
                             onClick={() => updateQuantity(item.id, -1)}
                             aria-label={`Decrease quantity of ${item.name}`}
-                            className="flex h-9 w-9 items-center justify-center text-[#2A1F1D] transition hover:bg-[#F4E9D7]"
+                            className="flex h-9 w-9 items-center justify-center text-[#1A1412] transition hover:bg-[#F4E9D7]"
                           >
                             <Minus size={14} />
                           </button>
@@ -163,7 +163,7 @@ export default function CartPage() {
                             type="button"
                             onClick={() => updateQuantity(item.id, 1)}
                             aria-label={`Increase quantity of ${item.name}`}
-                            className="flex h-9 w-9 items-center justify-center text-[#2A1F1D] transition hover:bg-[#F4E9D7]"
+                            className="flex h-9 w-9 items-center justify-center text-[#1A1412] transition hover:bg-[#F4E9D7]"
                           >
                             <Plus size={14} />
                           </button>
@@ -185,7 +185,7 @@ export default function CartPage() {
 
               <Link
                 href="/products"
-                className="mt-7 inline-flex items-center gap-2 rounded-full border border-[#8C7A6B]/50 px-6 py-2.5 text-xs font-medium uppercase tracking-wider text-[#2A1F1D] transition hover:border-[#5A0F18] hover:text-[#5A0F18]"
+                className="mt-7 inline-flex items-center gap-2 rounded-full border border-[#8C7A6B]/50 px-6 py-2.5 text-xs font-medium uppercase tracking-wider text-[#1A1412] transition hover:border-[#5A0F18] hover:text-[#5A0F18]"
               >
                 &larr; Continue Shopping
               </Link>
@@ -235,7 +235,7 @@ export default function CartPage() {
               </Link>
 
               <div className="mt-5 flex items-center justify-center gap-2 text-xs text-[#5C4F48]">
-                <ShieldCheck size={15} className="shrink-0 text-[#C9A24B]" />
+                <ShieldCheck size={15} className="shrink-0 text-[#5A0F18]" />
                 <span>Insured delivery &amp; BIS hallmarked assurance</span>
               </div>
 

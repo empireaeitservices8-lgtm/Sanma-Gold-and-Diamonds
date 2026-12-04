@@ -112,7 +112,7 @@ export default function AboutPage() {
             </Link>
             <Link
               href="/products?metal=DIAMOND"
-              className="rounded-full border border-[#8C7A6B]/55 px-8 py-3.5 text-sm font-medium text-[#2A1F1D] transition hover:border-[#5A0F18] hover:text-[#5A0F18]"
+              className="rounded-full border border-[#8C7A6B]/55 px-8 py-3.5 text-sm font-medium text-[#1A1412] transition hover:border-[#5A0F18] hover:text-[#5A0F18]"
             >
               View Diamonds
             </Link>
@@ -150,7 +150,7 @@ export default function AboutPage() {
               >
                 <div>
                   <div className="flex items-center justify-between border-b border-[#D6C5B3]/60 pb-4">
-                    <span className="text-xs font-semibold tracking-[0.25em] text-[#C9A24B]">
+                    <span className="text-xs font-semibold tracking-[0.25em] text-[#5A0F18]">
                       {item.number}
                     </span>
                     <span className="h-1.5 w-1.5 rounded-full bg-[#C9A24B]" />

@@ -62,15 +62,15 @@ export function CategorySection() {
       <div className="mx-auto max-w-7xl">
         <div className="mb-10 text-center sm:mb-14">
           <div className="mb-3 flex items-center justify-center gap-3">
-            <span className="h-px w-8 bg-[#C9A24B]" />
-            <p className="text-xs font-semibold uppercase tracking-[0.26em] text-[#5A0F18]">
+            <span className="h-px w-8 bg-[#B0842D]" />
+            <p className="text-xs font-semibold uppercase tracking-[0.26em] text-[#B0842D]">
               Find Your Style
             </p>
-            <span className="h-px w-8 bg-[#C9A24B]" />
+            <span className="h-px w-8 bg-[#B0842D]" />
           </div>
           <h2 className="text-3xl tracking-tight text-[#1A1412] sm:text-5xl">
             <span className="font-bold">Shop By</span>{" "}
-            <span className="font-light text-[#5A0F18]">Category</span>
+            <span className="font-light text-[#B0842D]">Category</span>
           </h2>
           <p className="mt-4 text-sm text-[#5C4F48]">
             Explore jewellery that reflects your personality.
@@ -95,7 +95,7 @@ export function CategorySection() {
               </div>
 
               <div className="mt-4 text-center">
-                <h3 className="font-[family-name:var(--font-bodoni)] text-xl text-[#1A1412] transition group-hover:text-[#5A0F18]">
+                <h3 className="text-xl font-semibold text-[#1A1412] transition group-hover:text-[#5A0F18]">
                   {category.name}
                 </h3>
                 <span className="mt-1.5 inline-block text-xs font-medium uppercase tracking-[0.2em] text-[#5A0F18]">
@@ -117,14 +117,14 @@ export function SignatureProducts() {
         <div className="mb-12 flex flex-wrap items-end justify-between gap-5">
           <div>
             <div className="mb-3 flex items-center gap-3">
-              <p className="text-xs font-semibold uppercase tracking-[0.26em] text-[#5A0F18]">
+              <p className="text-xs font-semibold uppercase tracking-[0.26em] text-[#B0842D]">
                 Handpicked For You
               </p>
-              <span className="h-px w-10 bg-[#C9A24B]" />
+              <span className="h-px w-10 bg-[#B0842D]" />
             </div>
             <h2 className="text-3xl tracking-tight text-[#1A1412] sm:text-5xl">
               <span className="font-bold">Signature</span>{" "}
-              <span className="font-light text-[#5A0F18]">Collection</span>
+              <span className="font-light text-[#B0842D]">Collection</span>
             </h2>
           </div>
 
@@ -159,7 +159,7 @@ export function SignatureProducts() {
                 <p className="text-xs uppercase tracking-[0.18em] text-[#5C4F48]">
                   {product.category}
                 </p>
-                <h3 className="mt-2 font-[family-name:var(--font-bodoni)] text-2xl text-[#1A1412]">
+                <h3 className="mt-2 text-2xl font-semibold text-[#1A1412]">
                   {product.name}
                 </h3>
                 <div className="mt-4 flex items-center justify-between">
@@ -206,15 +206,15 @@ export function TrustSection() {
       <div className="mx-auto max-w-7xl">
         <div className="mx-auto mb-14 max-w-2xl text-center">
           <div className="mb-3 flex items-center justify-center gap-3">
-            <span className="h-px w-8 bg-[#C9A24B]" />
-            <p className="text-xs font-semibold uppercase tracking-[0.26em] text-[#5A0F18]">
+            <span className="h-px w-8 bg-[#B0842D]" />
+            <p className="text-xs font-semibold uppercase tracking-[0.26em] text-[#B0842D]">
               The Sanma Promise
             </p>
-            <span className="h-px w-8 bg-[#C9A24B]" />
+            <span className="h-px w-8 bg-[#B0842D]" />
           </div>
           <h2 className="text-3xl tracking-tight text-[#1A1412] sm:text-5xl">
             <span className="font-bold">More Than Just</span>{" "}
-            <span className="font-light text-[#5A0F18]">Jewellery</span>
+            <span className="font-light text-[#B0842D]">Jewellery</span>
           </h2>
         </div>
 
@@ -224,10 +224,10 @@ export function TrustSection() {
               key={feature.number}
               className="rounded-2xl border border-[#D6C5B3]/70 bg-[#F4E9D7]/60 px-7 py-9 text-center"
             >
-              <p className="font-[family-name:var(--font-bodoni)] text-4xl text-[#C9A24B]">
+              <p className="text-3xl font-bold text-[#C9A24B]">
                 {feature.number}
               </p>
-              <h3 className="mt-5 font-[family-name:var(--font-bodoni)] text-2xl text-[#1A1412]">
+              <h3 className="mt-5 text-xl font-semibold text-[#1A1412]">
                 {feature.title}
               </h3>
               <p className="mx-auto mt-3 max-w-xs text-sm leading-7 text-[#5C4F48]">
@@ -281,14 +281,14 @@ export function StoreSection() {
 
         <div>
           <div className="mb-4 flex items-center gap-3">
-            <p className="text-xs font-semibold uppercase tracking-[0.26em] text-[#5A0F18]">
+            <p className="text-xs font-semibold uppercase tracking-[0.26em] text-[#B0842D]">
               Visit Sanma
             </p>
-            <span className="h-px w-10 bg-[#C9A24B]" />
+            <span className="h-px w-10 bg-[#B0842D]" />
           </div>
           <h2 className="text-3xl leading-tight tracking-tight text-[#1A1412] sm:text-5xl">
             <span className="font-bold">Experience Jewellery</span>{" "}
-            <span className="font-light text-[#5A0F18]">Beyond The Ordinary</span>
+            <span className="font-light text-[#B0842D]">Beyond The Ordinary</span>
           </h2>
           <p className="mt-6 text-sm leading-8 text-[#5C4F48] sm:text-base">
             Discover our collections and find a piece that makes every

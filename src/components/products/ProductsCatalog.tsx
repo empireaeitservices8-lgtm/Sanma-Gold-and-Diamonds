@@ -251,7 +251,7 @@ export default function ProductsCatalog() {
                   className={`rounded-full px-5 py-2 text-xs font-medium tracking-wide transition ${
                     activeMetal === tab.key
                       ? "bg-[#5A0F18] text-white shadow-sm"
-                      : "border border-[#8C7A6B]/45 bg-[#FBF2E3] text-[#2A1F1D] hover:border-[#5A0F18] hover:text-[#5A0F18]"
+                      : "border border-[#8C7A6B]/45 bg-[#FBF2E3] text-[#1A1412] hover:border-[#5A0F18] hover:text-[#5A0F18]"
                   }`}
                 >
                   {tab.label}
@@ -328,7 +328,7 @@ export default function ProductsCatalog() {
         {/* Product Grid */}
         {filteredProducts.length === 0 ? (
           <div className="rounded-2xl border border-[#D6C5B3]/60 bg-[#F4E9D7]/50 px-6 py-16 text-center">
-            <Search size={32} className="mx-auto text-[#C9A24B]" />
+            <Search size={32} className="mx-auto text-[#5A0F18]" />
             <h2 className="mt-4 font-[family-name:var(--font-playfair)] text-2xl text-[#1A1412]">
               No matching jewellery found
             </h2>
@@ -384,7 +384,7 @@ export default function ProductsCatalog() {
                       <p className="text-sm font-semibold text-[#5A0F18] sm:text-base">
                         {formatPrice(product.price)}
                       </p>
-                      <span className="text-[11px] font-medium text-[#2A1F1D] transition group-hover:text-[#5A0F18]">
+                      <span className="text-[11px] font-medium text-[#1A1412] transition group-hover:text-[#5A0F18]">
                         View &rarr;
                       </span>
                     </div>

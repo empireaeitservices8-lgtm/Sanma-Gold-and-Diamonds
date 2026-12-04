@@ -46,7 +46,7 @@ export default function WishlistPage() {
       <div className="mx-auto max-w-6xl">
         <Link
           href="/account"
-          className="mb-8 inline-flex items-center gap-2 text-sm text-[#6B6360] hover:text-[#5A0F18]"
+          className="mb-8 inline-flex items-center gap-2 text-sm text-[#5C4F48] hover:text-[#5A0F18]"
         >
           <ArrowLeft size={16} />
           Back to My Account
@@ -54,18 +54,18 @@ export default function WishlistPage() {
 
         <div className="mb-10 flex flex-wrap items-end justify-between gap-4">
           <div>
-            <p className="text-xs font-semibold uppercase tracking-[0.25em] text-[#C9A24B]">
+            <p className="text-xs font-semibold uppercase tracking-[0.25em] text-[#5A0F18]">
               Your Collection
             </p>
             <h1 className="mt-2 font-[family-name:var(--font-playfair)] text-4xl text-[#5A0F18]">
               My Wishlist
             </h1>
-            <p className="mt-3 text-sm text-[#6B6360]">
+            <p className="mt-3 text-sm text-[#5C4F48]">
               Keep your favourite jewellery close.
             </p>
           </div>
 
-          <div className="flex items-center gap-2 text-sm text-[#6B6360]">
+          <div className="flex items-center gap-2 text-sm text-[#5C4F48]">
             <Heart size={18} className="text-[#5A0F18]" />
             {products.length} Saved Items
           </div>
@@ -73,11 +73,11 @@ export default function WishlistPage() {
 
         {products.length === 0 ? (
           <div className="border border-[#E2E8F0] bg-white px-6 py-20 text-center">
-            <Heart size={42} className="mx-auto text-[#C9A24B]" />
+            <Heart size={42} className="mx-auto text-[#5A0F18]" />
             <h2 className="mt-5 font-[family-name:var(--font-playfair)] text-2xl text-[#5A0F18]">
               Your Wishlist is Empty
             </h2>
-            <p className="mt-3 text-sm text-[#6B6360]">
+            <p className="mt-3 text-sm text-[#5C4F48]">
               Explore our collection and save your favourite pieces.
             </p>
             <Link
@@ -101,14 +101,14 @@ export default function WishlistPage() {
                   <button
                     onClick={() => removeProduct(product.id)}
                     aria-label={`Remove ${product.name} from wishlist`}
-                    className="absolute right-4 top-4 flex h-10 w-10 items-center justify-center bg-white text-[#5A0F18] transition hover:rounded-full bg-[#5A0F18] hover:text-white"
+                    className="absolute right-4 top-4 flex h-10 w-10 items-center justify-center bg-white text-[#5A0F18] transition hover:bg-[#5A0F18] hover:text-white"
                   >
                     <Trash2 size={18} />
                   </button>
                 </div>
 
                 <div className="p-5">
-                  <p className="text-xs uppercase tracking-wider text-[#C9A24B]">
+                  <p className="text-xs uppercase tracking-wider text-[#5A0F18]">
                     {product.category}
                   </p>
                   <h2 className="mt-2 font-[family-name:var(--font-playfair)] text-xl text-[#5A0F18]">

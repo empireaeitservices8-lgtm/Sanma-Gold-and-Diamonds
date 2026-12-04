@@ -86,7 +86,7 @@ export default function ContactPage() {
                     <h3 className="font-[family-name:var(--font-playfair)] text-lg text-[#1A1412]">
                       {card.title}
                     </h3>
-                    <p className="mt-1 text-sm font-medium text-[#2A1F1D]">
+                    <p className="mt-1 text-sm font-medium text-[#1A1412]">
                       {card.line1}
                     </p>
                     <p className="text-xs text-[#5C4F48]">{card.line2}</p>
@@ -97,7 +97,7 @@ export default function ContactPage() {
           </div>
 
           <div className="mt-6 rounded-2xl bg-[#5A0F18] p-6 text-[#FBF2E3]">
-            <div className="flex items-center gap-3 text-[#C9A24B]">
+            <div className="flex items-center gap-3 text-[#5A0F18]">
               <span className="text-xs font-semibold uppercase tracking-[0.2em]">
                 Private Consultation
               </span>
@@ -122,7 +122,7 @@ export default function ContactPage() {
 
           <form onSubmit={handleSubmit} className="mt-7 space-y-5">
             <div className="grid gap-5 sm:grid-cols-2">
-              <label className="block text-xs font-medium uppercase tracking-wider text-[#2A1F1D]">
+              <label className="block text-xs font-medium uppercase tracking-wider text-[#1A1412]">
                 Full Name *
                 <input
                   required
@@ -134,7 +134,7 @@ export default function ContactPage() {
                 />
               </label>
 
-              <label className="block text-xs font-medium uppercase tracking-wider text-[#2A1F1D]">
+              <label className="block text-xs font-medium uppercase tracking-wider text-[#1A1412]">
                 Phone Number
                 <input
                   type="tel"
@@ -146,7 +146,7 @@ export default function ContactPage() {
               </label>
             </div>
 
-            <label className="block text-xs font-medium uppercase tracking-wider text-[#2A1F1D]">
+            <label className="block text-xs font-medium uppercase tracking-wider text-[#1A1412]">
               Email Address *
               <input
                 required
@@ -158,7 +158,7 @@ export default function ContactPage() {
               />
             </label>
 
-            <label className="block text-xs font-medium uppercase tracking-wider text-[#2A1F1D]">
+            <label className="block text-xs font-medium uppercase tracking-wider text-[#1A1412]">
               Subject *
               <select
                 required
@@ -177,7 +177,7 @@ export default function ContactPage() {
               </select>
             </label>
 
-            <label className="block text-xs font-medium uppercase tracking-wider text-[#2A1F1D]">
+            <label className="block text-xs font-medium uppercase tracking-wider text-[#1A1412]">
               Your Message *
               <textarea
                 required

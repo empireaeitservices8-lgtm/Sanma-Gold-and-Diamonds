@@ -43,13 +43,13 @@ export default function RegisterPage() {
 
           <div className="relative z-10">
             <div className="mb-6 flex h-14 w-14 items-center justify-center rounded-full border border-[#C9A24B]/70 bg-[#5A0F18]/70 backdrop-blur-sm">
-              <span className="font-[family-name:var(--font-playfair)] text-2xl text-[#C9A24B]">
+              <span className="font-[family-name:var(--font-playfair)] text-2xl text-[#5A0F18]">
                 S
               </span>
             </div>
 
             <div className="mb-3 flex items-center gap-3">
-              <p className="text-[11px] font-semibold uppercase tracking-[0.26em] text-[#C9A24B]">
+              <p className="text-[11px] font-semibold uppercase tracking-[0.26em] text-[#5A0F18]">
                 Join Sanma
               </p>
               <span className="h-px w-8 bg-[#C9A24B]" />
@@ -85,12 +85,12 @@ export default function RegisterPage() {
           </p>
 
           <form onSubmit={handleSubmit} className="mt-7 grid gap-4 sm:grid-cols-2 sm:gap-5">
-            <label className="text-xs font-medium uppercase tracking-wider text-[#2A1F1D] sm:col-span-2">
+            <label className="text-xs font-medium uppercase tracking-wider text-[#1A1412] sm:col-span-2">
               Full Name *
               <span className="relative mt-2 block">
                 <UserRound
                   size={17}
-                  className="pointer-events-none absolute left-4 top-1/2 -translate-y-1/2 text-[#C9A24B]"
+                  className="pointer-events-none absolute left-4 top-1/2 -translate-y-1/2 text-[#5A0F18]"
                 />
                 <input
                   required
@@ -102,12 +102,12 @@ export default function RegisterPage() {
               </span>
             </label>
 
-            <label className="text-xs font-medium uppercase tracking-wider text-[#2A1F1D]">
+            <label className="text-xs font-medium uppercase tracking-wider text-[#1A1412]">
               Email Address *
               <span className="relative mt-2 block">
                 <Mail
                   size={17}
-                  className="pointer-events-none absolute left-4 top-1/2 -translate-y-1/2 text-[#C9A24B]"
+                  className="pointer-events-none absolute left-4 top-1/2 -translate-y-1/2 text-[#5A0F18]"
                 />
                 <input
                   required
@@ -120,12 +120,12 @@ export default function RegisterPage() {
               </span>
             </label>
 
-            <label className="text-xs font-medium uppercase tracking-wider text-[#2A1F1D]">
+            <label className="text-xs font-medium uppercase tracking-wider text-[#1A1412]">
               Phone Number *
               <span className="relative mt-2 block">
                 <Phone
                   size={17}
-                  className="pointer-events-none absolute left-4 top-1/2 -translate-y-1/2 text-[#C9A24B]"
+                  className="pointer-events-none absolute left-4 top-1/2 -translate-y-1/2 text-[#5A0F18]"
                 />
                 <input
                   required
@@ -138,12 +138,12 @@ export default function RegisterPage() {
               </span>
             </label>
 
-            <label className="text-xs font-medium uppercase tracking-wider text-[#2A1F1D]">
+            <label className="text-xs font-medium uppercase tracking-wider text-[#1A1412]">
               Password *
               <span className="relative mt-2 block">
                 <LockKeyhole
                   size={17}
-                  className="pointer-events-none absolute left-4 top-1/2 -translate-y-1/2 text-[#C9A24B]"
+                  className="pointer-events-none absolute left-4 top-1/2 -translate-y-1/2 text-[#5A0F18]"
                 />
                 <input
                   required
@@ -165,12 +165,12 @@ export default function RegisterPage() {
               </span>
             </label>
 
-            <label className="text-xs font-medium uppercase tracking-wider text-[#2A1F1D]">
+            <label className="text-xs font-medium uppercase tracking-wider text-[#1A1412]">
               Confirm Password *
               <span className="relative mt-2 block">
                 <LockKeyhole
                   size={17}
-                  className="pointer-events-none absolute left-4 top-1/2 -translate-y-1/2 text-[#C9A24B]"
+                  className="pointer-events-none absolute left-4 top-1/2 -translate-y-1/2 text-[#5A0F18]"
                 />
                 <input
                   required

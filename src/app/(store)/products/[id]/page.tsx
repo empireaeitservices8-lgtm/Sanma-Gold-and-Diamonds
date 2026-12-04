@@ -202,7 +202,7 @@ export default async function ProductDetailsPage({
 
               <Link
                 href="/products"
-                className="block rounded-full border border-[#8C7A6B]/55 px-6 py-3.5 text-center text-sm font-medium text-[#2A1F1D] transition hover:border-[#5A0F18] hover:bg-[#5A0F18] hover:text-white"
+                className="block rounded-full border border-[#8C7A6B]/55 px-6 py-3.5 text-center text-sm font-medium text-[#1A1412] transition hover:border-[#5A0F18] hover:bg-[#5A0F18] hover:text-white"
               >
                 Continue Shopping
               </Link>
@@ -218,7 +218,7 @@ export default async function ProductDetailsPage({
       {/* Pricing information */}
       <section className="bg-[#F4E9D7] px-5 py-16">
         <div className="mx-auto max-w-4xl text-center">
-          <p className="text-xs font-semibold uppercase tracking-[0.3em] text-[#C9A24B]">
+          <p className="text-xs font-semibold uppercase tracking-[0.3em] text-[#5A0F18]">
             Pricing Transparency
           </p>
 
@@ -226,7 +226,7 @@ export default async function ProductDetailsPage({
             Understand Your Jewellery Price
           </h2>
 
-          <p className="mt-5 text-sm leading-8 text-[#6B6360]">
+          <p className="mt-5 text-sm leading-8 text-[#5C4F48]">
             The final jewellery price is calculated using the applicable
             metal rate, net weight, making charges, stone value and applicable taxes.
             A detailed price breakdown will be available when live pricing is connected.

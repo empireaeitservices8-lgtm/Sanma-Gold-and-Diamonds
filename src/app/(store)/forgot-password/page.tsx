@@ -22,7 +22,7 @@ export default function ForgotPasswordPage() {
       <div className="mx-auto max-w-md">
         <Link
           href="/login"
-          className="mb-8 inline-flex items-center gap-2 text-sm text-[#6B6360] transition hover:text-[#5A0F18]"
+          className="mb-8 inline-flex items-center gap-2 text-sm text-[#5C4F48] transition hover:text-[#5A0F18]"
         >
           <ArrowLeft size={16} />
           Back to Login
@@ -33,7 +33,7 @@ export default function ForgotPasswordPage() {
             <ShieldCheck size={28} />
           </div>
 
-          <p className="mb-2 text-xs font-semibold uppercase tracking-[0.25em] text-[#C9A24B]">
+          <p className="mb-2 text-xs font-semibold uppercase tracking-[0.25em] text-[#5A0F18]">
             Account Recovery
           </p>
 
@@ -41,7 +41,7 @@ export default function ForgotPasswordPage() {
             Forgot Password?
           </h1>
 
-          <p className="mt-3 text-sm leading-6 text-[#6B6360]">
+          <p className="mt-3 text-sm leading-6 text-[#5C4F48]">
             Enter the email address associated with your account.
             We will help you reset your password.
           </p>
@@ -52,7 +52,7 @@ export default function ForgotPasswordPage() {
                 <Mail size={18} />
                 <span className="font-semibold">Request received</span>
               </div>
-              <p className="text-sm leading-6 text-[#6B6360]">
+              <p className="text-sm leading-6 text-[#5C4F48]">
                 This is a demo confirmation. Password reset emails are
                 not connected yet.
               </p>
@@ -93,7 +93,7 @@ export default function ForgotPasswordPage() {
           )}
 
           <div className="mt-8 border-t border-[#E2E8F0] pt-6 text-center">
-            <p className="text-sm text-[#6B6360]">
+            <p className="text-sm text-[#5C4F48]">
               Remember your password?{" "}
               <Link
                 href="/login"
@@ -105,7 +105,7 @@ export default function ForgotPasswordPage() {
           </div>
         </div>
 
-        <p className="mt-6 text-center text-xs text-[#6B6360]">
+        <p className="mt-6 text-center text-xs text-[#5C4F48]">
           Sanma Gold & Diamonds
         </p>
       </div>
