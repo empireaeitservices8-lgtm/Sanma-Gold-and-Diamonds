@@ -1,26 +1,67 @@
+
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-background: #0E1726;
+  --color-surface: #15213A;
+  --color-gold: #C9A24B;
+  --color-ivory: #F4EFE6;
+  --color-muted: #B8B2A5;
+  --color-gold-border: rgb(201 162 75 / 25%);
+
+  --font-heading: var(--font-jakarta);
+  --font-body: var(--font-jakarta);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+:root {
+  color-scheme: dark;
+  --font-playfair: var(--font-jakarta);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: #0E1726;
+  color: #F4EFE6;
+  font-family: var(--font-jakarta), sans-serif;
+  margin: 0;
+}
+
+button, a, input {
+  -webkit-tap-highlight-color: transparent;
+}
+
+button, a {
+  transition: all 200ms ease;
+}
+
+::selection {
+  background: #C9A24B;
+  color: #0E1726;
+}
+
+.gold-text {
+  background: linear-gradient(110deg, #E8D39C, #C9A24B, #F0DDA9);
+  background-clip: text;
+  color: transparent;
+}
+
+.gold-border {
+  border: 1px solid rgb(201 162 75 / 25%);
+}
+
+.section-padding {
+  padding: 80px 0;
+}
+
+@media (max-width: 768px) {
+  .section-padding {
+    padding: 52px 0;
+  }
 }
